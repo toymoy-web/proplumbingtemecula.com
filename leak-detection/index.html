@@ -41,6 +41,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="service-closing-call-fit">main .service-close{margin:clamp(1.5rem,4vw,3rem) auto;width:min(65rem,calc(100% - 2rem));box-sizing:border-box;padding:clamp(1rem,3vw,1.5rem);background:#eef3f5;color:#1b2e38;border:1px solid #c0ccd1;border-radius:.55rem} main .service-close p{margin:0 0 .8rem} main .service-close a{display:inline-flex;align-items:center;min-block-size:44px;padding:.45rem 1rem;box-sizing:border-box;border-radius:.35rem;font-weight:750;color:white;background:#164538;text-decoration:none}</style>
 <style id="body-dispatch-content-width">main > #body-dispatch{max-inline-size:70rem;inline-size:calc(100% - 2rem);box-sizing:border-box;margin-inline:auto}</style>
 <style id="service-nav-call-contrast">nav .navlinks>a.btn[href^="tel:"]{color:#fff}nav .navlinks>a.btn[href^="tel:"]:hover{color:#fff}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -65,15 +70,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div>
 </div></section>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-l1" aria-labelledby="leadsmart-intake-l1-title">
 <h2 id="leadsmart-intake-l1-title">Hidden leaks, pipe joints and leaking shutoff valves</h2>
 <p>Call about leak detection in a kitchen or bathroom, a hidden line in a wall or ceiling, or a leak below ground. If it is a basement or outdoor pipe that needs repair, say where water appears. A high bill or meter movement with taps off can help locate a hidden leak. A leaking shutoff valve or pipe joint can also look like a larger line problem. Listening, electronic and thermal checks are possible methods, depending on the location.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need help finding a leak?</strong><p class="body-dispatch-text">Share where you first noticed water and whether it is still spreading.</p></div><a class="body-dispatch-call" href="tel:+19514671450">Call (951) 467-1450</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <p>Leak detection finds where water is escaping when there's no obvious source, a yard or meter-line leak, a leak inside a wall or ceiling, a failing shutoff valve, or a service line leak between the water meter and the house. This is the page for a leak that isn't visibly under the concrete slab, a leak confirmed or suspected to be under the foundation itself has its own dedicated approach on the slab leak detection page.</p>
 <img alt="Leak Detection in Temecula, CA" class="pagephoto" height="675" loading="lazy" src="/assets/img/photos/leak-detection.webp" width="1200"/>
